@@ -117,11 +117,6 @@ You’re welcome to contribute! 🎉
 4. Open a Pull Request  
 
 ---
+ 
 
-## 📫 Contact
-
-**Sarthak Kumar Singh**  
-📧 [ok4ysarthak@gmail.com]  
-
----
 
